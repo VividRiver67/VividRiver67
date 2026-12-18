@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi all, I'm VividRiver67 ✨
 
-<!--
-**VividRiver67/VividRiver67** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer · C
 
-Here are some ideas to get you started:
+> Yo! Learning something new every day | OCaml | fountain pens & astronomy
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `C++ & Python` · `C` · `Zig` · `JavaScript` · `OCaml` · `TypeScript, React & Node.js`
+
+### Languages
+
+- Learning Vietnamese & Mandarin
+
+### Curious about
+
+- Python
+- CLI design
+- testing
+
+### Beyond code
+
+- Never far from vinyl records
+- Usually outside when the weather cooperates
+
+### Right now
+
+- 📚 Learning Julia and Kotlin
+- 🔨 Building a parser for an obscure format
+- 🧪 Exploring distributed systems
